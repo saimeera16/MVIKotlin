@@ -30,6 +30,7 @@ if (!startParameter.projectProperties.containsKey("check_publication")) {
     include(":mvikotlin-test-internal")
     include(":mvikotlin-main")
     include(":mvikotlin-logging")
+    include(":mvikotlin-fsm")
     include(":mvikotlin-timetravel")
     include(":mvikotlin-timetravel-proto-internal")
     include(":mvikotlin-timetravel-client:client-internal")
